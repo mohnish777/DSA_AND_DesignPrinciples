@@ -31,7 +31,7 @@ fun main() {
     }
 
     scope1.launch {
-        delay(300.milliseconds)
+        delay(3000.milliseconds)
         parentJob.cancel() // cancellation flows downwards (propogates downwards) do - meaning it will cancel all its child coroutines
     }
 
